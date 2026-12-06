@@ -89,7 +89,11 @@ class _ManDanhSachState extends State<ManDanhSach> {
         theoTieuDe: _sapXep == KieuSapXep.tieuDe,
       );
 
-  void _napLai() => setState(() => _tuongLai = _truyVan());
+  void _napLai() {
+    setState(() {
+      _tuongLai = _truyVan();
+    });
+  }
 
   @override
   void dispose() {
