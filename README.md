@@ -9,7 +9,6 @@
 * **Lớp học phần:** Lập trình thiết bị di động (INT4211)
 * **Môi trường thực thi:** Flutter 3.35+ (Material 3) trên macOS (Apple Silicon)
 * **Thiết bị thử nghiệm:** Máy ảo Pixel 8 (Android 17, API 37.1)
-* **Repository GitHub:** `https://github.com/tuandatdl/F7_231A290089` (Private, đã mời giảng viên làm Collaborator)
 
 ---
 
